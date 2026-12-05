@@ -79,14 +79,14 @@ export const projects = [
     icon: "cloud",
     description:
       "Memory priority-based scheduling algorithm for cloud data centers, using a machine learning dynamic clustering algorithm.",
-    tech: ["CloudSim", "Machine Learning", "[Add other tools]"],
+    tech: ["CloudSim", "Machine Learning", "OpenStack"],
     features: [
       "Cloud resource allocation and VM placement",
       "Memory priority-based scheduling",
       "Machine learning-based dynamic clustering",
       "Performance comparison with other scheduling algorithms",
     ],
-    status: "[Add project status / results]",
+    status: "Completed",
     github: "", demo: "",
   },
   {
@@ -96,14 +96,14 @@ export const projects = [
     icon: "heart",
     description:
       "A web-based system that supports student mental well-being by managing mental health-related information and wellness support services.",
-    tech: [TBD],
+    tech: [React.js,Node.js,MachineLearning,MobileApplication],
     features: [
       "Platform for students to access mental wellness resources",
       "Organizes student mental health-related information",
       "Supports communication between students and authorized support personnel",
       "User-friendly, accessible interface",
     ],
-    status: "[Add project status]",
+    status: "Completed",
     github: "", demo: "",
   },
   {
@@ -113,14 +113,14 @@ export const projects = [
     icon: "leaf",
     description:
       "A web-based platform that improves electronic waste collection and management by connecting users with an organized disposal and collection process.",
-    tech: [TBD],
+    tech: [React.js,Node.js],
     features: [
       "Users can submit e-waste collection requests",
       "Organizes electronic waste collection information",
       "Supports proper disposal and recycling awareness",
       "Encourages responsible e-waste management",
     ],
-    status: "[Add project status]",
+    status: "Completed",
     github: "", demo: "",
   },
   {
@@ -130,9 +130,9 @@ export const projects = [
     icon: "cpu",
     description:
       "Embedded systems mini-project monitoring the temperature and current of an extension board using Arduino and sensors.",
-    tech: ["Arduino", "Sensors", "[Add other components]"],
+    tech: ["Arduino", "Sensors",],
     features: ["Temperature monitoring", "Current monitoring", "[Add more details]"],
-    status: "[Add project status]",
+    status: "Completed",
     github: "", demo: "",
   },
 ];
