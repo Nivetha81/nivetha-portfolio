@@ -96,7 +96,7 @@ export const projects = [
     icon: "heart",
     description:
       "A web-based system that supports student mental well-being by managing mental health-related information and wellness support services.",
-    tech: [React.js,Node.js,MachineLearning,MobileApplication],
+    tech: ["React.js,Node.js,MachineLearning,MobileApplication"],
     features: [
       "Platform for students to access mental wellness resources",
       "Organizes student mental health-related information",
@@ -113,7 +113,7 @@ export const projects = [
     icon: "leaf",
     description:
       "A web-based platform that improves electronic waste collection and management by connecting users with an organized disposal and collection process.",
-    tech: [React.js,Node.js],
+    tech: ["React.js,Node.js"],
     features: [
       "Users can submit e-waste collection requests",
       "Organizes electronic waste collection information",
